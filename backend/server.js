@@ -4,8 +4,7 @@ const os = require("os");
 
 const app = express();
 
-const PORT = 5000;
-
+const PORT = process.env.PORT || 5000;
 // Busca la IP local (de la red WiFi) para mostrarla al iniciar
 function obtenerIPLocal() {
     const interfaces = os.networkInterfaces();
